@@ -1,0 +1,9 @@
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Disallow admin and private pages
+Disallow: /thank-you
+
+# Sitemap location
+Sitemap: https://suryamtechsolar.com/sitemap.xml
