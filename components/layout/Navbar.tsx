@@ -1,7 +1,8 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
 import { Menu, Phone } from "lucide-react";
@@ -40,9 +41,15 @@ const Navbar: React.FC<NavbarProps> = ({ onMobileMenuToggle }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2">
-            <div className="w-12 h-12 bg-gradient-to-br from-solar-orange to-orange-500 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-xl">ST</span>
+          <Link href="/" className="flex items-center gap-3">
+            <div className="relative w-12 h-12 flex-shrink-0">
+              <Image
+                src="/logo.png"
+                alt="Suryamtech Engineering Logo"
+                fill
+                className="object-contain"
+                priority
+              />
             </div>
             <div className="hidden sm:block">
               <div className="text-lg font-bold text-charcoal font-poppins">

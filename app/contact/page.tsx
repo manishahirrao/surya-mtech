@@ -57,45 +57,7 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* Why Contact Us Section */}
-      <section className="py-20 bg-white">
-        <div className="container mx-auto px-4 max-w-7xl">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-3xl font-bold text-gray-900 mb-6">
-              Why Choose Suryamtech?
-            </h2>
-            <div className="grid md:grid-cols-3 gap-8 mt-12">
-              <div className="text-center">
-                <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="text-2xl">⚡</span>
-                </div>
-                <h3 className="font-bold text-gray-900 mb-2">Fast Response</h3>
-                <p className="text-gray-600 text-sm">
-                  We respond to all inquiries within 24 hours
-                </p>
-              </div>
-              <div className="text-center">
-                <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="text-2xl">🎯</span>
-                </div>
-                <h3 className="font-bold text-gray-900 mb-2">Expert Guidance</h3>
-                <p className="text-gray-600 text-sm">
-                  Get personalized advice from solar experts
-                </p>
-              </div>
-              <div className="text-center">
-                <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="text-2xl">💰</span>
-                </div>
-                <h3 className="font-bold text-gray-900 mb-2">Free Consultation</h3>
-                <p className="text-gray-600 text-sm">
-                  No-obligation consultation and site assessment
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       {/* Structured Data - BreadcrumbList */}
       <script

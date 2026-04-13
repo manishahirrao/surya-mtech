@@ -22,13 +22,13 @@ const LayoutWrapper: React.FC<LayoutWrapperProps> = ({ children }) => {
   };
 
   return (
-    <>
+    <div className="overflow-x-hidden w-full">
       <Navbar onMobileMenuToggle={handleMobileMenuToggle} />
       <MobileMenu isOpen={isMobileMenuOpen} onClose={handleMobileMenuClose} />
-      <main className="min-h-screen pt-20">{children}</main>
+      <main className="min-h-screen pt-20 w-full overflow-x-hidden">{children}</main>
       <Footer />
       <FloatingCTA />
-    </>
+    </div>
   );
 };
 

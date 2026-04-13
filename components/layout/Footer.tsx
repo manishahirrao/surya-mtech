@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Mail, Phone, MapPin } from "lucide-react";
 
 const Footer: React.FC = () => {
@@ -26,9 +27,14 @@ const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           {/* Company Info */}
           <div>
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 bg-gradient-to-br from-solar-orange to-orange-500 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-lg">ST</span>
+            <Link href="/" className="flex items-center gap-3 mb-4">
+              <div className="relative w-12 h-12 flex-shrink-0">
+                <Image
+                  src="/logo.png"
+                  alt="Suryamtech Engineering Logo"
+                  fill
+                  className="object-contain"
+                />
               </div>
               <div>
                 <div className="text-lg font-bold font-poppins">
@@ -36,7 +42,7 @@ const Footer: React.FC = () => {
                 </div>
                 <div className="text-xs text-gray-300">Engineering</div>
               </div>
-            </div>
+            </Link>
             <p className="text-sm text-gray-300 mb-4">
               Premier solar rooftop service provider in Bhopal, Madhya Pradesh. 
               Delivering smart innovation for a sustainable future.
@@ -153,24 +159,55 @@ const Footer: React.FC = () => {
           </div>
         </div>
 
+
+
+                
         {/* Bottom Bar */}
-        <div className="pt-8 border-t border-white/10">
+        <div className="pt-4 border-t border-white/10">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-sm text-gray-300">
+            <p className="text-sm text-gray-300 order-2 md:order-1">
               © {currentYear} Suryamtech Engineering. All rights reserved.
             </p>
-            <div className="flex gap-6">
+            
+            {/* Developer Credit - Center */}
+            <div className="order-1 md:order-2">
+              <p className="text-sm text-gray-400">
+                Designed & Developed by{" "}
+                <a
+                  href="https://adwikindia.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-solar-orange hover:text-orange-400 font-semibold transition-colors"
+                >
+                  AdwikIndia
+                </a>
+              </p>
+            </div>
+
+            <div className="flex flex-wrap justify-center gap-3 md:gap-4 order-3">
               <Link
-                href="/privacy"
-                className="text-sm text-gray-300 hover:text-solar-orange transition-colors"
+                href="/privacy-policy"
+                className="text-xs text-gray-400 hover:text-solar-orange transition-colors"
               >
                 Privacy Policy
               </Link>
               <Link
-                href="/terms"
-                className="text-sm text-gray-300 hover:text-solar-orange transition-colors"
+                href="/terms-conditions"
+                className="text-xs text-gray-400 hover:text-solar-orange transition-colors"
               >
-                Terms of Service
+                Terms & Conditions
+              </Link>
+              <Link
+                href="/refund-policy"
+                className="text-xs text-gray-400 hover:text-solar-orange transition-colors"
+              >
+                Refund Policy
+              </Link>
+              <Link
+                href="/shipping-policy"
+                className="text-xs text-gray-400 hover:text-solar-orange transition-colors"
+              >
+                Shipping Policy
               </Link>
             </div>
           </div>

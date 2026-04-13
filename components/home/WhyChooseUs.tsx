@@ -6,112 +6,73 @@ import { Globe, Zap, Award, Wrench } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
 import ProgressBar from "@/components/ui/ProgressBar";
 import { staggerContainer, staggerItem } from "@/lib/animations";
+import { Shield,Users,Headphones } from "lucide-react";
 
-const features = [
+const whyChooseUs = [
   {
-    icon: Globe,
-    title: "Global Expertise",
-    description: "International standards with local understanding, delivering world-class solar solutions.",
-  },
-  {
-    icon: Zap,
-    title: "Energy Solutions",
-    description: "Comprehensive renewable energy systems tailored to your specific needs and goals.",
+    icon: Shield,
+    title: 'Quality Assurance',
+    description: 'Premium equipment from trusted manufacturers with comprehensive warranties and certifications.'
   },
   {
     icon: Award,
-    title: "Robust Experience",
-    description: "Over a decade of proven excellence with 180K+ installed capacity across 12K+ systems.",
+    title: 'Expert Team',
+    description: 'Certified engineers and technicians with 10+ years of experience in solar installations.'
   },
   {
-    icon: Wrench,
-    title: "Easy Installation",
-    description: "Streamlined installation process with minimal disruption and maximum efficiency.",
+    icon: Users,
+    title: 'Customer First',
+    description: '500+ satisfied clients with personalized solutions tailored to your specific needs.'
   },
+  {
+    icon: Headphones,
+    title: '24/7 Support',
+    description: 'Dedicated customer support and maintenance services for uninterrupted solar performance.'
+  }
 ];
 
 const WhyChooseUs: React.FC = () => {
   return (
     <section className="relative py-20 overflow-hidden">
-      {/* Background with overlay */}
-      <div className="absolute inset-0 z-0">
-        <div className="absolute inset-0 bg-gradient-to-br from-midnight-blue/95 to-deep-blue/95 z-10" />
-        <div 
-          className="absolute inset-0 bg-cover bg-center opacity-20"
-          style={{
-            backgroundImage: "url('/images/hero/solar-panels-bg.jpg')",
-          }}
-        />
-      </div>
-
-      <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionHeading
-          tag="Why Choose Us"
-          title="Empowering Tomorrow, Today - With Suryamtech"
-          subtitle="Commitment to Sustainable Energy Solutions"
-          align="center"
-          className="text-white [&_h2]:text-white [&_p]:text-gray-300"
-        />
-
-        {/* Features Grid */}
-        <motion.div
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.2 }}
-          variants={staggerContainer}
-          className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16"
-        >
-          {features.map((feature, index) => {
-            const Icon = feature.icon;
-            return (
-              <motion.div
-                key={feature.title}
-                variants={staggerItem}
-                className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/15 transition-all duration-200"
-              >
-                <div className="w-14 h-14 bg-gradient-to-br from-solar-orange to-yellow-400 rounded-xl flex items-center justify-center mb-4">
-                  <Icon className="w-7 h-7 text-white" />
-                </div>
-                <h3 className="text-xl font-bold text-white font-poppins mb-2">
-                  {feature.title}
-                </h3>
-                <p className="text-gray-300 text-sm">
-                  {feature.description}
-                </p>
-              </motion.div>
-            );
-          })}
-        </motion.div>
-
-        {/* Progress Bars */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ delay: 0.4 }}
-          className="max-w-2xl mx-auto space-y-6"
-        >
-          <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
-            <h3 className="text-xl font-bold text-white font-poppins mb-6">
-              Our Expertise
-            </h3>
-            <div className="space-y-6">
-              <ProgressBar
-                label="Wind Turbines"
-                percentage={70}
-                color="#E8670A"
-                className="[&_span]:text-white [&_div]:bg-white/20"
-              />
-              <ProgressBar
-                label="Hybrid Energy"
-                percentage={80}
-                color="#E8670A"
-                className="[&_span]:text-white [&_div]:bg-white/20"
-              />
-            </div>
+      {/* Why Choose Us Section */}
+      <section className="py-20 bg-gradient-to-b from-gray-50 to-white">
+        <div className="container mx-auto px-4 max-w-7xl">
+          <div className="text-center mb-12">
+            <span className="text-sm font-semibold text-orange-500 uppercase tracking-wider">
+              Why Suryamtech
+            </span>
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-2">
+              Why Choose Us
+            </h2>
+            <p className="text-gray-600 mt-4 max-w-2xl mx-auto">
+              We combine technical expertise, quality equipment, and customer-centric 
+              approach to deliver exceptional solar solutions.
+            </p>
           </div>
-        </motion.div>
-      </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {whyChooseUs.map((feature, index) => {
+              const Icon = feature.icon;
+              return (
+                <div
+                  key={index}
+                  className="bg-white p-6 rounded-xl border border-gray-200 hover:border-orange-300 hover:shadow-lg transition-all duration-300"
+                >
+                  <div className="w-14 h-14 bg-orange-100 rounded-xl flex items-center justify-center mb-4">
+                    <Icon className="w-7 h-7 text-orange-500" />
+                  </div>
+                  <h3 className="text-lg font-bold text-gray-900 mb-2">
+                    {feature.title}
+                  </h3>
+                  <p className="text-gray-600 text-sm leading-relaxed">
+                    {feature.description}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
     </section>
   );
 };

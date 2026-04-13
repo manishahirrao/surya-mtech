@@ -2,6 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Phone } from "lucide-react";
@@ -49,12 +50,22 @@ const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onClose }) => {
             <div className="flex flex-col h-full">
               {/* Header */}
               <div className="flex items-center justify-between p-6 border-b border-silver-line">
-                <div>
-                  <div className="text-lg font-bold text-charcoal font-poppins">
-                    Suryamtech
+                <Link href="/" onClick={onClose} className="flex items-center gap-2">
+                  <div className="relative w-10 h-10 flex-shrink-0">
+                    <Image
+                      src="/logo.png"
+                      alt="Suryamtech Engineering Logo"
+                      fill
+                      className="object-contain"
+                    />
                   </div>
-                  <div className="text-xs text-steel-gray">Engineering</div>
-                </div>
+                  <div>
+                    <div className="text-lg font-bold text-charcoal font-poppins">
+                      Suryamtech
+                    </div>
+                    <div className="text-xs text-steel-gray">Engineering</div>
+                  </div>
+                </Link>
                 <button
                   onClick={onClose}
                   className="p-2 rounded-lg hover:bg-cloud-white transition-colors"

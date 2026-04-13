@@ -1,8 +1,7 @@
 import { MissionVision } from '@/components/about/MissionVision';
 import { ValuesSection } from '@/components/about/ValuesSection';
 import { AboutImages } from '@/components/about/AboutImages';
-import CTABanner from '@/components/home/CTABanner';
-import { CheckCircle, Play, MapPin, Mail, Phone } from 'lucide-react';
+import { CheckCircle, Play } from 'lucide-react';
 import { aboutMetadata } from '@/lib/data/metadata';
 
 export const metadata = aboutMetadata;
@@ -33,14 +32,18 @@ export default function AboutPage() {
         </div>
       </section>
 
+     {/* Company Images */}
+      <AboutImages />
+
       {/* Mission & Vision */}
       <MissionVision />
 
       {/* Our Values */}
       <ValuesSection />
 
-      {/* Company Images */}
-      <AboutImages />
+     
+
+    
 
       {/* Benefits Section */}
       <section className="py-20 bg-gradient-to-b from-gray-50 to-white">
@@ -92,67 +95,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Contact Strip */}
-      <section className="py-16 bg-gradient-to-r from-gray-900 to-gray-800">
-        <div className="container mx-auto px-4 max-w-7xl">
-          <div className="grid md:grid-cols-3 gap-8 text-center">
-            {/* Address */}
-            <div className="flex flex-col items-center gap-3">
-              <div className="w-12 h-12 bg-orange-500 rounded-xl flex items-center justify-center">
-                <MapPin className="w-6 h-6 text-white" />
-              </div>
-              <div>
-                <h3 className="text-white font-semibold mb-1">Visit Us</h3>
-                <p className="text-gray-300 text-sm">
-                  SHOP NO-22, NEW MARKET<br />
-                  Govindpura, Bhopal, MP 462023
-                </p>
-              </div>
-            </div>
-
-            {/* Email */}
-            <div className="flex flex-col items-center gap-3">
-              <div className="w-12 h-12 bg-orange-500 rounded-xl flex items-center justify-center">
-                <Mail className="w-6 h-6 text-white" />
-              </div>
-              <div>
-                <h3 className="text-white font-semibold mb-1">Email Us</h3>
-                <a
-                  href="mailto:suryamtechengg@gmail.com"
-                  className="text-gray-300 text-sm hover:text-orange-400 transition-colors"
-                >
-                  suryamtechengg@gmail.com
-                </a>
-              </div>
-            </div>
-
-            {/* Phone */}
-            <div className="flex flex-col items-center gap-3">
-              <div className="w-12 h-12 bg-orange-500 rounded-xl flex items-center justify-center">
-                <Phone className="w-6 h-6 text-white" />
-              </div>
-              <div>
-                <h3 className="text-white font-semibold mb-1">Call Us</h3>
-                <a
-                  href="tel:+919644393777"
-                  className="text-gray-300 text-sm hover:text-orange-400 transition-colors block"
-                >
-                  +91 9644393777
-                </a>
-                <a
-                  href="tel:+919993642777"
-                  className="text-gray-300 text-sm hover:text-orange-400 transition-colors block"
-                >
-                  +91 9993642777
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* CTA Banner */}
-      <CTABanner />
+   
 
       {/* Structured Data - BreadcrumbList */}
       <script

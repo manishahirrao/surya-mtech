@@ -37,25 +37,7 @@ export default function PortfolioPage() {
       {/* Portfolio Section */}
       <section className="py-20 bg-gradient-to-b from-white to-gray-50">
         <div className="container mx-auto px-4 max-w-7xl">
-          {/* Stats Bar */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16">
-            <div className="bg-white p-6 rounded-xl border border-gray-200 text-center">
-              <div className="text-3xl font-bold text-orange-500 mb-1">180K+</div>
-              <div className="text-sm text-gray-600">Installed Capacity</div>
-            </div>
-            <div className="bg-white p-6 rounded-xl border border-gray-200 text-center">
-              <div className="text-3xl font-bold text-blue-600 mb-1">12K+</div>
-              <div className="text-sm text-gray-600">Systems Installed</div>
-            </div>
-            <div className="bg-white p-6 rounded-xl border border-gray-200 text-center">
-              <div className="text-3xl font-bold text-green-500 mb-1">500+</div>
-              <div className="text-sm text-gray-600">Happy Clients</div>
-            </div>
-            <div className="bg-white p-6 rounded-xl border border-gray-200 text-center">
-              <div className="text-3xl font-bold text-purple-600 mb-1">10+</div>
-              <div className="text-sm text-gray-600">Years Experience</div>
-            </div>
-          </div>
+          
 
           {/* Filter Bar */}
           <FilterBar

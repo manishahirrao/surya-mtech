@@ -4,11 +4,11 @@ import React from "react";
 import { motion } from "framer-motion";
 import { ArrowRight, Play } from "lucide-react";
 import Button from "@/components/ui/Button";
-import { fadeUp, fadeRight } from "@/lib/animations";
+import { fadeRight } from "@/lib/animations";
 
 const HeroSection: React.FC = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-space-dark via-midnight-blue to-deep-blue">
+    <section className="relative min-h-[calc(100vh-5rem)] sm:min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-space-dark via-midnight-blue to-deep-blue">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-gradient-to-r from-space-dark/95 via-midnight-blue/80 to-transparent z-10" />
@@ -21,8 +21,8 @@ const HeroSection: React.FC = () => {
       </div>
 
       {/* Content */}
-      <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+      <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-12 lg:py-20">
+        <div className="grid lg:grid-cols-2 gap-6 lg:gap-12 items-center">
           {/* Left Column - Text Content */}
           <motion.div
             initial="hidden"
@@ -30,18 +30,7 @@ const HeroSection: React.FC = () => {
             variants={fadeRight}
             className="text-white"
           >
-            {/* Tag */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 }}
-              className="inline-flex items-center gap-2 px-4 py-2 bg-solar-orange/20 border border-solar-orange/30 rounded-full mb-6"
-            >
-              <span className="w-2 h-2 bg-solar-orange rounded-full animate-pulse" />
-              <span className="text-sm font-medium text-solar-orange">
-                #1 Solar Solutions in Bhopal
-              </span>
-            </motion.div>
+           
 
             {/* Headline */}
             <motion.h1
@@ -61,7 +50,7 @@ const HeroSection: React.FC = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4 }}
-              className="text-lg md:text-xl text-gray-300 mb-8 leading-relaxed"
+              className="text-base md:text-xl text-gray-300 mb-6 sm:mb-8 leading-relaxed"
             >
               Trusted Solar Rooftop Installation, Engineering & Maintenance in Bhopal, MP. 
               Join 500+ satisfied customers in their journey to sustainable energy.
@@ -72,7 +61,7 @@ const HeroSection: React.FC = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5 }}
-              className="flex flex-col sm:flex-row gap-4"
+              className="flex flex-col sm:flex-row gap-3 sm:gap-4"
             >
               <Button
                 href="/contact"
@@ -98,28 +87,16 @@ const HeroSection: React.FC = () => {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.6 }}
-              className="mt-12 flex items-center gap-8 flex-wrap"
+              className="mt-6 sm:mt-12 flex items-center gap-6 flex-wrap"
             >
               <div className="flex items-center gap-2">
-                <div className="flex -space-x-2">
-                  {[1, 2, 3, 4].map((i) => (
-                    <div
-                      key={i}
-                      className="w-10 h-10 rounded-full bg-gradient-to-br from-solar-orange to-yellow-400 border-2 border-midnight-blue flex items-center justify-center text-white font-bold text-sm"
-                    >
-                      {i === 4 ? "+" : ""}
-                    </div>
-                  ))}
-                </div>
-                <div className="text-sm">
-                  <div className="font-semibold">500+ Happy Clients</div>
-                  <div className="text-gray-400">Trusted by businesses</div>
-                </div>
+                <div className="text-2xl sm:text-3xl font-bold text-solar-orange font-space-grotesk">500+</div>
+                <div className="text-xs sm:text-sm text-gray-300">Happy<br />Clients</div>
               </div>
-              <div className="h-12 w-px bg-white/20" />
-              <div className="text-sm">
-                <div className="font-semibold">10+ Years</div>
-                <div className="text-gray-400">Industry Experience</div>
+              <div className="w-px h-12 bg-white/20"></div>
+              <div className="flex items-center gap-2">
+                <div className="text-2xl sm:text-3xl font-bold text-solar-orange font-space-grotesk">10+</div>
+                <div className="text-xs sm:text-sm text-gray-300">Years<br />Experience</div>
               </div>
             </motion.div>
           </motion.div>

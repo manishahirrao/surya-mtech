@@ -1,9 +1,7 @@
 import HeroSection from "@/components/home/HeroSection";
-import StatsBar from "@/components/home/StatsBar";
 import AboutStrip from "@/components/home/AboutStrip";
 import ServicesSection from "@/components/home/ServicesSection";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
-import CTABanner from "@/components/home/CTABanner";
 import ConsultationForm from "@/components/home/ConsultationForm";
 import PortfolioPreview from "@/components/home/PortfolioPreview";
 import ClientLogos from "@/components/home/ClientLogos";
@@ -21,16 +19,18 @@ export default function Home() {
       />
       
       <HeroSection />
-      <StatsBar />
+     
       <AboutStrip />
+       
       <ServicesSection />
       <WhyChooseUs />
-      <CTABanner />
-      <ConsultationForm />
+      
+      
       <PortfolioPreview />
       <ClientLogos />
       <Testimonials />
       <BrochureSection />
+      <ConsultationForm />
     </>
   );
 }
